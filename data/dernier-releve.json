@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-03",
+  "score_pourcent": 0,
+  "resultats": [
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 1,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 2,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 3,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 4,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 5,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 6,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 7,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 8,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 9,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "GitHub Models",
+      "question": 10,
+      "citee": "erreur",
+      "extrait": "Unexpected token 'O', \"OK \" is not valid JSON"
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 1,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 2,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 3,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 4,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 5,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 6,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 7,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 8,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 9,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    },
+    {
+      "date": "2026-12-03",
+      "ia": "Gemini",
+      "question": 10,
+      "citee": "erreur",
+      "extrait": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
+    }
+  ]
+}
